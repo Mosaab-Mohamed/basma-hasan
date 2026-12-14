@@ -538,7 +538,6 @@ footer:after {
     --section-gap: 70px;
   }
   .paper {
-    background-attachment: scroll;
     background-size: contain;
   }
   .book:after {

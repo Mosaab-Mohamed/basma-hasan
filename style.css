@@ -449,8 +449,7 @@ article a {
 .paper {
   background:
     linear-gradient(#fffaf066, #fffaf054),
-    url(public/parchment.png) center/100% 100%;
-  background-attachment: fixed;
+    url(public/parchment.webp) center/100% 100%;
   background-size: cover;
 }
 .hero {
@@ -485,16 +484,14 @@ footer:after {
 footer:after {
   background:
     linear-gradient(#87caff17, #87caff17),
-    url(public/night.png) center/100% 100%;
-  background-attachment: fixed;
+    url(public/night.webp) center/100% 100%;
   background-size: cover;
   inset: 0;
 }
 .stationery {
   background:
     linear-gradient(#fffaf03d, #fffaf03d),
-    url(public/stationery.png) center/100% 100%;
-  background-attachment: fixed;
+    url(public/stationery.webp) center/100% 100%;
 }
 .poems {
   padding-block: calc(var(--space) + 1vw) 0;
@@ -531,14 +528,17 @@ footer:after {
 }
 @media (max-width: 800px) {
   :root {
-    --space: 36px;
-    --section-gap: 32px;
+    --space: 70px;
+    --section-gap: 70px;
   }
   .book:after {
     background-size: cover;
   }
   .stationery {
     background-image: url(public/grain.svg), radial-gradient(#fff7ea, #ffeacd);
+    background-size:
+      200px 200px,
+      100% 100%;
   }
   .book {
     margin-block: -28px;
@@ -552,7 +552,7 @@ footer:after {
   }
   .paper {
     background-image:
-      linear-gradient(#fffaf075, #fffaf075), url(public/parchment.png);
+      linear-gradient(#fffaf075, #fffaf075), url(public/parchment.webp);
     background-size:
       100% 100%,
       120% 100%;

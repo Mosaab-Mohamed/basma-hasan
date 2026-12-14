@@ -486,16 +486,18 @@ footer:after {
   background:
     linear-gradient(#87caff17, #87caff17),
     url(public/night.webp) center/100% 100%;
-  background-attachment: fixed;
   background-size: cover;
   inset: 0;
 }
 .stationery {
+  --art-height: min(16.67vw, 50%);
   background:
-    linear-gradient(#fffaf03d, #fffaf03d),
-    url(public/stationery.webp) center/100% 100%;
-  background-attachment: fixed;
-  background-size: cover;
+    linear-gradient(
+      #ffe4c4 calc(50% - var(--art-height)),
+      transparent 43% 57%,
+      #ffe4c4 calc(50% + var(--art-height))
+    ),
+    url(public/stationery.webp) center / contain no-repeat #ffe4c4;
 }
 .poems {
   padding-block: calc(var(--space) + 1vw) 0;
@@ -535,8 +537,21 @@ footer:after {
     --space: 70px;
     --section-gap: 70px;
   }
+  .paper {
+    background-size: contain;
+  }
   .book:after {
     background-size: cover;
+  }
+  .stationery {
+    background:
+      linear-gradient(
+        #ffe4c4 calc(56% - 16.67vw),
+        transparent 54% 58%,
+        #ffe4c4 calc(56% + 16.67vw)
+      ),
+      url(public/stationery.webp) center calc(56% + 2vw) / cover no-repeat
+        #ffe4c4;
   }
   .book {
     margin-block: -28px;
@@ -547,9 +562,6 @@ footer:after {
   .book:before,
   .book:after {
     mask-image: var(--mobile-tear-mask);
-  }
-  .paper {
-    background-size: contain;
   }
   .about p {
     max-width: min(19em, 84%);

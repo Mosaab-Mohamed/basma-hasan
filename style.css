@@ -538,8 +538,9 @@ footer:after {
     --section-gap: 70px;
   }
   .paper {
-    background-attachment: scroll;
-    background-size: contain;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: left;
   }
   .book:after {
     background-size: cover;
